@@ -1,6 +1,6 @@
 {
  "name": "Panel de Control Maestro",
- "short_name": "Maestro",
+ "short_name": "Panel de Control Maestro",
  "lang": "es",
  "start_url": "./?app",
  "scope": "./",
